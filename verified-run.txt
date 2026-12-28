@@ -1,0 +1,338 @@
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+Build directory [local build directory]
+fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+⚠ [4996/5079] Built Hanson.Statement (24s)
+warning: Hanson/Statement.lean: imports `Mathlib.Analysis.Normed.Lp.lpSpace` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Hanson/Statement.lean: imports `Mathlib.Analysis.RCLike.Lemmas` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Hanson/Statement.lean: imports `Mathlib.Topology.Baire.LocallyCompactRegular` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Hanson/Statement.lean: imports `Mathlib.Topology.Baire.Lemmas` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Hanson/Statement.lean: imports `Mathlib.Topology.Metrizable.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Hanson/Statement.lean: imports `Mathlib.Topology.UniformSpace.Ascoli` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Hanson/Statement.lean: imports `Mathlib.Topology.MetricSpace.UniformConvergence` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Hanson/Statement.lean: imports `Mathlib.Tactic.Module` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Hanson/Statement.lean: imports `Mathlib.Tactic.FieldSimp` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [4997/5079] Ran Hanson.Statement:irArts
+warning: Hanson/Statement.lean: imports `Mathlib.Analysis.Normed.Lp.lpSpace` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Hanson/Statement.lean: imports `Mathlib.Analysis.RCLike.Lemmas` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Hanson/Statement.lean: imports `Mathlib.Topology.Baire.LocallyCompactRegular` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Hanson/Statement.lean: imports `Mathlib.Topology.Baire.Lemmas` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Hanson/Statement.lean: imports `Mathlib.Topology.Metrizable.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Hanson/Statement.lean: imports `Mathlib.Topology.UniformSpace.Ascoli` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Hanson/Statement.lean: imports `Mathlib.Topology.MetricSpace.UniformConvergence` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Hanson/Statement.lean: imports `Mathlib.Tactic.Module` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Hanson/Statement.lean: imports `Mathlib.Tactic.FieldSimp` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+✔ [4998/5079] Built Hanson.Limits (6.0s)
+✔ [5000/5079] Built Hanson.Checks (6.3s)
+✔ [5002/5079] Built Hanson.Category (6.6s)
+✔ [5004/5079] Built Hanson.Geometry (8.1s)
+✔ [5006/5079] Built Hanson.Profile (5.2s)
+✔ [5008/5079] Built Hanson.Fixed (4.7s)
+✔ [5010/5079] Built Hanson.Convolution (5.6s)
+✔ [5012/5079] Built Hanson.Algebra (4.0s)
+✔ [5014/5079] Built Hanson.Tails (5.1s)
+✔ [5016/5079] Built Hanson.Uniform (5.9s)
+✔ [5018/5079] Built Hanson.Selection (6.1s)
+✔ [5020/5079] Built Hanson.Conclusion (4.8s)
+✔ [5022/5079] Built Hanson (3.3s)
+✔ [5025/5079] Built Main.Order (2.9s)
+✔ [5027/5079] Built Main.Taper (5.3s)
+⚠ [5029/5079] Built Main.Radial (6.6s)
+warning: Main/Radial.lean: imports `Mathlib.Tactic.Abel` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [5030/5079] Ran Main.Radial:irArts
+warning: Main/Radial.lean: imports `Mathlib.Tactic.Abel` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+✔ [5031/5079] Built Main.Logic (5.5s)
+✔ [5033/5079] Built Main.Semantics (6.6s)
+✔ [5035/5079] Built Main.Transfer (9.4s)
+✔ [5037/5079] Built Main.Bridge (2.9s)
+✔ [5039/5079] Built Main.Language (1.8s)
+✔ [5041/5079] Built Main.Types (2.5s)
+✔ [5043/5079] Built Main.Canonical (2.8s)
+✔ [5045/5079] Built Main.Product (2.4s)
+✔ [5047/5079] Built Main.Algebra (2.4s)
+✔ [5049/5079] Built Main.Symmetry (2.1s)
+✔ [5051/5079] Built Main.Phase (2.1s)
+✔ [5053/5079] Built Main.Cone (1.8s)
+✔ [5055/5079] Built Main.Mix (2.3s)
+✔ [5057/5079] Built Main.Approx (2.2s)
+✔ [5059/5079] Built Main.Dilation (5.1s)
+⚠ [5061/5079] Built Main.Exponent (1.0s)
+warning: Main/Exponent.lean:63:0: automatically included section variable(s) unused in theorem `Hanson.KM.copies_add`:
+  [NormedSpace ℝ E]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NormedSpace ℝ E] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+✔ [5063/5079] Built Main.Law (1.8s)
+✔ [5065/5079] Built Main.NoMax (1.0s)
+✔ [5067/5079] Built Main.Select (2.1s)
+⚠ [5069/5079] Built Main.Series (1.9s)
+warning: Main/Series.lean:19:0: automatically included section variable(s) unused in theorem `Hanson.KM.build`:
+  [IsScalarTower ℝ K E]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [IsScalarTower ℝ K E] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+✔ [5071/5079] Built Main.Embedding (2.2s)
+✔ [5073/5079] Built Main.Subspace (1.7s)
+✔ [5075/5079] Built Main.Criterion (1.6s)
+✔ [5077/5079] Built Main (1.0s)
+Build completed successfully (5079 jobs).
+lake build exit 0
+inductive Hanson.Logic.Ctx.{v} : Type v → Type v
+number of parameters: 1
+constructors:
+Hanson.Logic.Ctx.empty : {S : Type v} → Ctx S
+Hanson.Logic.Ctx.atom : {S : Type v} → S → Ctx S
+Hanson.Logic.Ctx.pair : {S : Type v} → Ctx S → Ctx S → Ctx S
+inductive Hanson.Logic.Term.{v, w} : {S : Type v} → Lang S → Ctx S → Ctx S → Type (max v w)
+number of parameters: 2
+constructors:
+Hanson.Logic.Term.id : {S : Type v} → {L : Lang S} → {a : Ctx S} → Term L a a
+Hanson.Logic.Term.nil : {S : Type v} → {L : Lang S} → {a : Ctx S} → Term L a Ctx.empty
+Hanson.Logic.Term.fst : {S : Type v} → {L : Lang S} → {a b : Ctx S} → Term L (a.pair b) a
+Hanson.Logic.Term.snd : {S : Type v} → {L : Lang S} → {a b : Ctx S} → Term L (a.pair b) b
+Hanson.Logic.Term.pair : {S : Type v} → {L : Lang S} → {a b c : Ctx S} → Term L a b → Term L a c → Term L a (b.pair c)
+Hanson.Logic.Term.comp : {S : Type v} → {L : Lang S} → {a b c : Ctx S} → Term L b c → Term L a b → Term L a c
+Hanson.Logic.Term.app : {S : Type v} → {L : Lang S} → {a : Ctx S} → {s : S} → L.func a s → Term L a (Ctx.atom s)
+inductive Hanson.Logic.Formula.{v, w} : {S : Type v} → Lang S → Ctx S → Type (max v w)
+number of parameters: 2
+constructors:
+Hanson.Logic.Formula.rel : {S : Type v} → {L : Lang S} → {a : Ctx S} → L.pred a → Formula L a
+Hanson.Logic.Formula.sub : {S : Type v} → {L : Lang S} → {a b : Ctx S} → Formula L b → Term L a b → Formula L a
+Hanson.Logic.Formula.conn : {S : Type v} →
+  {L : Lang S} →
+    {a : Ctx S} → (n : ℕ) → (f : (Fin n → ↑Value) → ↑Value) → Continuous f → (Fin n → Formula L a) → Formula L a
+Hanson.Logic.Formula.sup : {S : Type v} →
+  {L : Lang S} → {a : Ctx S} → (s : S) → Formula L (a.pair (Ctx.atom s)) → Formula L a
+Hanson.Logic.Formula.inf : {S : Type v} →
+  {L : Lang S} → {a : Ctx S} → (s : S) → Formula L (a.pair (Ctx.atom s)) → Formula L a
+def Hanson.Logic.Formula.eval.{v, w, u_1} : {S : Type v} →
+  {L : Lang S} → (M : Model L) → {a : Ctx S} → Formula L a → Env M.D a → ↑Value :=
+fun {S} {L} M x x_1 => Formula.brecOn (motive := fun x x_2 => Env M.D x → ↑Value) x_1 (Formula.eval._f M)
+structure Hanson.Logic.Model.{u, v, w} {S : Type v} (L : Lang S) : Type (max (max (u + 1) v) w)
+number of parameters: 2
+fields:
+  Hanson.Logic.Model.D : S → SortSpace
+  Hanson.Logic.Model.fn : {a : Ctx S} → {s : S} → L.func a s → Env self.D a → (self.D s).carrier
+  Hanson.Logic.Model.rel : {a : Ctx S} → L.pred a → Env self.D a → ↑Value
+  Hanson.Logic.Model.fnUC : ∀ {a : Ctx S} {s : S} (f : L.func a s), UniformContinuous (self.fn f)
+  Hanson.Logic.Model.relUC : ∀ {a : Ctx S} (p : L.pred a), UniformContinuous (self.rel p)
+constructor:
+  Hanson.Logic.Model.mk.{u, v, w} {S : Type v} {L : Lang S} (D : S → SortSpace)
+    (fn : {a : Ctx S} → {s : S} → L.func a s → Env D a → (D s).carrier)
+    (rel : {a : Ctx S} → L.pred a → Env D a → ↑Value)
+    (fnUC : ∀ {a : Ctx S} {s : S} (f : L.func a s), UniformContinuous (fn f))
+    (relUC : ∀ {a : Ctx S} (p : L.pred a), UniformContinuous (rel p)) : Model L
+def Hanson.Logic.theory.{v, w, u_1} : {S : Type v} → {L : Lang S} → Model L → Formula L Ctx.empty → ↑Value :=
+fun {S} {L} M p => Formula.eval M p PUnit.unit
+def Hanson.Logic.StableAt.{u, v, w} : {S : Type v} → {L : Lang S} → Model L → Prop :=
+fun {S} {L} M =>
+  ∀ {a b : Ctx S} (φ : Formula L (a.pair b)) (x : ℕ → Env M.D a) (y : ℕ → Env M.D b) (ε : ℝ),
+    0 < ε → ∃ i j, i < j ∧ dist (Formula.eval M φ (x i, y j)) (Formula.eval M φ (x j, y i)) < ε
+def Hanson.Logic.Stable.{u, v, w} : {S : Type v} → {L : Lang S} → (Formula L Ctx.empty → ↑Value) → Prop :=
+fun {S} {L} T => ∀ (M : Model L), theory M = T → StableAt M
+structure Hanson.Logic.Banach.{v, w, u_3, u_4, u_5} {S : Type v} {L : Lang S} (M : Model L) (K : Type u_3)
+  (X : Type u_4) [RCLike K] [NormedAddCommGroup X] [NormedSpace K X] [NormedSpace ℝ X] :
+  Type (max (max (max (max u_3 u_4) u_5) v) w)
+number of parameters: 9
+fields:
+  Hanson.Logic.Banach.s : S
+  Hanson.Logic.Banach.e : Ball X ≃ᵢ (M.D self.s).carrier
+  Hanson.Logic.Banach.norm : {n : ℕ} → (Fin n → K) → Formula L (args self.s n)
+  Hanson.Logic.Banach.sigma : {n : ℕ} → (Fin n → K) → Term L (args self.s n) (Ctx.atom self.s)
+  Hanson.Logic.Banach.norm_eval : ∀ {n : ℕ} (a : Fin n → K) (x : Fin n → Ball X),
+      ↑(Formula.eval M (self.norm a) (tuple n (⇑self.e ∘ x))) = ‖combination a x‖ / denom a
+  Hanson.Logic.Banach.sigma_eval : ∀ {n : ℕ} (a : Fin n → K) (x : Fin n → Ball X),
+      Term.eval M (self.sigma a) (tuple n (⇑self.e ∘ x)) = self.e (retract (combination a x))
+constructor:
+  Hanson.Logic.Banach.mk.{v, w, u_3, u_4, u_5} {S : Type v} {L : Lang S} {M : Model L} {K : Type u_3} {X : Type u_4}
+    [RCLike K] [NormedAddCommGroup X] [NormedSpace K X] [NormedSpace ℝ X] (s : S) (e : Ball X ≃ᵢ (M.D s).carrier)
+    (norm : {n : ℕ} → (Fin n → K) → Formula L (args s n))
+    (sigma : {n : ℕ} → (Fin n → K) → Term L (args s n) (Ctx.atom s))
+    (norm_eval :
+      ∀ {n : ℕ} (a : Fin n → K) (x : Fin n → Ball X),
+        ↑(Formula.eval M (norm a) (tuple n (⇑e ∘ x))) = ‖combination a x‖ / denom a)
+    (sigma_eval :
+      ∀ {n : ℕ} (a : Fin n → K) (x : Fin n → Ball X),
+        Term.eval M (sigma a) (tuple n (⇑e ∘ x)) = e (retract (combination a x))) :
+    Banach M K X
+def Hanson.KMStable.{u_2} : (E : Type u_2) → [NormedAddCommGroup E] → Prop :=
+fun E [NormedAddCommGroup E] =>
+  ∀ (x y : ℕ → E),
+    BddSeq x →
+      BddSeq y →
+        ∀ (U V : Ultrafilter ℕ),
+          Free U →
+            Free V →
+              (realLim U fun i => realLim V fun j => ‖x i + y j‖) = realLim V fun j => realLim U fun i => ‖x i + y j‖
+def Hanson.ContainsLp.{u_1, u_2} : {𝕜 : Type u_1} →
+  {X : Type u_2} →
+    [inst : RCLike 𝕜] → [inst_1 : NormedAddCommGroup X] → [inst_2 : NormedSpace 𝕜 X] → Submodule 𝕜 X → Prop :=
+fun {𝕜} {X} [RCLike 𝕜] [NormedAddCommGroup X] [NormedSpace 𝕜 X] Y =>
+  ∃ p, ∃ (x : Fact (1 ≤ p)), p ≠ ∞ ∧ ∃ J, (∀ (x_1 : ↥(SeqLp 𝕜 p)), J x_1 ∈ Y) ∧ ∀ (x_1 : ↥(SeqLp 𝕜 p)), ‖x_1‖ ≤ ‖J x_1‖
+def Hanson.OscStable.{u_2, u_3} : {X : Type u_2} →
+  [inst : NormedAddCommGroup X] → (𝕜 : Type u_3) → [inst_1 : RCLike 𝕜] → [NormedSpace 𝕜 X] → (Ball X → ↑Value) → Prop :=
+fun {X} [NormedAddCommGroup X] 𝕜 [RCLike 𝕜] [NormedSpace 𝕜 X] g =>
+  ∀ (Y : Submodule 𝕜 X),
+    IsClosed ↑Y →
+      ¬FiniteDimensional 𝕜 ↥Y → ∀ (ε : ℝ), 0 < ε → ∃ Z ≤ Y, IsClosed ↑Z ∧ ¬FiniteDimensional 𝕜 ↥Z ∧ sphereOsc g Z < ε
+def Hanson.sphereOsc.{u_1, u_2} : {𝕜 : Type u_1} →
+  {X : Type u_2} →
+    [inst : RCLike 𝕜] →
+      [inst_1 : NormedAddCommGroup X] → [inst_2 : NormedSpace 𝕜 X] → (Ball X → ↑Value) → Submodule 𝕜 X → ℝ :=
+fun {𝕜} {X} [RCLike 𝕜] [NormedAddCommGroup X] [NormedSpace 𝕜 X] g Z =>
+  sSup {d | ∃ x y, ↑x ∈ Z ∧ ↑y ∈ Z ∧ ‖↑x‖ = 1 ∧ ‖↑y‖ = 1 ∧ d = |↑(g x) - ↑(g y)|}
+Hanson.krivineMaurey.{u_1, u_2} {E : Type u_1} [NormedAddCommGroup E] {K : Type u_2} [RCLike K] [NormedSpace K E]
+  [CompleteSpace E] (hs : KMStable E) (hi : ¬FiniteDimensional K E) : ContainsLp ⊤
+Hanson.theorem11_local.{u, v, w, u_1, u_2} {S : Type v} {L : Lang S} {M : Model L} {K : Type u_1} {X : Type u_2}
+  [RCLike K] [NormedAddCommGroup X] [CompleteSpace X] [NormedSpace K X] [NormedSpace ℝ X] [IsScalarTower ℝ K X]
+  (B : BallInterp M X) (h : StableAt M) {c : Ctx S} (φ : Formula L ((Ctx.atom B.s).pair c)) (z : Env M.D c) :
+  OscStable K (predOnBall B φ z)
+Hanson.theorem11_proved.{u, v, w, u_1, u_2} {S : Type v} {L : Lang S} {M : Model L} {K : Type u_1} {X : Type u_2}
+  [RCLike K] [NormedAddCommGroup X] [CompleteSpace X] [NormedSpace K X] [NormedSpace ℝ X] [IsScalarTower ℝ K X]
+  (B : Banach M K X) (h : Stable (theory M)) {c : Ctx S} (φ : Formula L ((Ctx.atom B.s).pair c)) (z : Env M.D c) :
+  OscStable K fun x => Formula.eval M φ (B.e x, z)
+Hanson.theorem11_sSup.{u, v, w, u_1, u_2} {S : Type v} {L : Lang S} {M : Model L} {K : Type u_1} {X : Type u_2}
+  [RCLike K] [NormedAddCommGroup X] [CompleteSpace X] [NormedSpace K X] [NormedSpace ℝ X] [IsScalarTower ℝ K X]
+  (B : Banach M K X) (h : Stable (theory M)) {c : Ctx S} (φ : Formula L ((Ctx.atom B.s).pair c)) (z : Env M.D c)
+  (Y : Submodule K X) (hY : IsClosed ↑Y) (hI : ¬FiniteDimensional K ↥Y) {ε : ℝ} (he : 0 < ε) :
+  ∃ Z ≤ Y,
+    IsClosed ↑Z ∧
+      ¬FiniteDimensional K ↥Z ∧
+        sSup
+            {d |
+              ∃ x y,
+                ↑x ∈ Z ∧
+                  ↑y ∈ Z ∧
+                    ‖↑x‖ = 1 ∧ ‖↑y‖ = 1 ∧ d = |↑(Formula.eval M φ (B.e x, z)) - ↑(Formula.eval M φ (B.e y, z))|} <
+          ε
+Hanson.theorem11_affine.{u, v, w, u_1, u_2} {S : Type v} {L : Lang S} {M : Model L} {K : Type u_1} {X : Type u_2}
+  [RCLike K] [NormedAddCommGroup X] [CompleteSpace X] [NormedSpace K X] [NormedSpace ℝ X] [IsScalarTower ℝ K X]
+  (B : Banach M K X) (h : Stable (theory M)) {c : Ctx S} (φ : Formula L ((Ctx.atom B.s).pair c)) (z : Env M.D c)
+  (a b : ℝ) (Y : Submodule K X) (hY : IsClosed ↑Y) (hI : ¬FiniteDimensional K ↥Y) {ε : ℝ} (he : 0 < ε) :
+  ∃ Z ≤ Y,
+    IsClosed ↑Z ∧
+      ¬FiniteDimensional K ↥Z ∧
+        sSup
+            {d |
+              ∃ x y,
+                ↑x ∈ Z ∧
+                  ↑y ∈ Z ∧
+                    ‖↑x‖ = 1 ∧
+                      ‖↑y‖ = 1 ∧
+                        d = |a * ↑(Formula.eval M φ (B.e x, z)) + b - (a * ↑(Formula.eval M φ (B.e y, z)) + b)|} <
+          ε
+'Hanson.theorem12_proved' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hanson.theorem12_sSup' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hanson.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hanson.StableMatrix.commutes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hanson.Logic.Formula.uc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hanson.Logic.stable_commutes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hanson.Logic.norm_stable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hanson.Logic.radial_dl' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hanson.Logic.baseBanach' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hanson.KM.norm_matrix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hanson.KM.left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hanson.KM.round_cone' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hanson.KM.taper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hanson.KM.taper_mix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hanson.KM.approximate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hanson.KM.eigen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hanson.KM.exponent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hanson.KM.Ray.power' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hanson.KM.noIdem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hanson.KM.power_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hanson.KM.select' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hanson.KM.estimates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hanson.KM.embedding' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hanson.KM.separableKM' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hanson.km_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hanson.krivineMaurey' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hanson.hereditary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hanson.proposition62' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hanson.theorem11_local' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hanson.theorem11_proved' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hanson.theorem11_sSup' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hanson.theorem11_affine' depends on axioms: [propext, Classical.choice, Quot.sound]
+lake env lean Audit.lean exit 0
+replaying Hanson.Algebra
+passed Hanson.Algebra
+replaying Hanson.Category
+passed Hanson.Category
+replaying Hanson.Checks
+passed Hanson.Checks
+replaying Hanson.Conclusion
+passed Hanson.Conclusion
+replaying Hanson.Convolution
+passed Hanson.Convolution
+replaying Hanson.Fixed
+passed Hanson.Fixed
+replaying Hanson.Geometry
+passed Hanson.Geometry
+replaying Hanson.Limits
+passed Hanson.Limits
+replaying Hanson.Profile
+passed Hanson.Profile
+replaying Hanson.Selection
+passed Hanson.Selection
+replaying Hanson.Statement
+passed Hanson.Statement
+replaying Hanson.Tails
+passed Hanson.Tails
+replaying Hanson.Uniform
+passed Hanson.Uniform
+replaying Main.Algebra
+passed Main.Algebra
+replaying Main.Approx
+passed Main.Approx
+replaying Main.Bridge
+passed Main.Bridge
+replaying Main.Canonical
+passed Main.Canonical
+replaying Main.Cone
+passed Main.Cone
+replaying Main.Criterion
+passed Main.Criterion
+replaying Main.Dilation
+passed Main.Dilation
+replaying Main.Embedding
+passed Main.Embedding
+replaying Main.Exponent
+passed Main.Exponent
+replaying Main.Language
+passed Main.Language
+replaying Main.Law
+passed Main.Law
+replaying Main.Logic
+passed Main.Logic
+replaying Main.Mix
+passed Main.Mix
+replaying Main.NoMax
+passed Main.NoMax
+replaying Main.Order
+passed Main.Order
+replaying Main.Phase
+passed Main.Phase
+replaying Main.Product
+passed Main.Product
+replaying Main.Radial
+passed Main.Radial
+replaying Main.Select
+passed Main.Select
+replaying Main.Semantics
+passed Main.Semantics
+replaying Main.Series
+passed Main.Series
+replaying Main.Subspace
+passed Main.Subspace
+replaying Main.Symmetry
+passed Main.Symmetry
+replaying Main.Taper
+passed Main.Taper
+replaying Main.Transfer
+passed Main.Transfer
+replaying Main.Types
+passed Main.Types
+replaying Main with --fresh
+passed Main --fresh
+isolated replay exit 0
